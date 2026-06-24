@@ -1,0 +1,7 @@
+# apt でインストールする追加パッケージを1行1パッケージで記述します。
+# 変更後は make build でイメージを再ビルドしてください。
+#
+# 例:
+# vim          # rails credentials:edit 等でエディタが必要な場合
+# libvips-dev  # Active Storage の画像処理が必要な場合
+libyaml-dev
