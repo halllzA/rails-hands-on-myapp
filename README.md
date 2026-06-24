@@ -1,5 +1,6 @@
 # 環境構築手順
-1. `.env`をルート直下に作成し、下記をコピペ
+1. 本リポジトリをclone、zipファイルダウンロードなりでローカルに資材を落とす
+2. `.env`をルート直下に作成し、下記をコピペ
 
 ```.env
 AWS_ENDPOINT=http://seaweedfs:8333
@@ -11,7 +12,7 @@ DB_HOST=mysql
 DB_PASSWORD=password
 ```
 
-2. 下記を実行
+3. 下記を実行
 ```zsh
 make setup
 ```
