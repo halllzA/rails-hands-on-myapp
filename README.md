@@ -1,24 +1,17 @@
-# README
+# 環境構築手順
+1. `.env`をルート直下に作成し、下記をコピペ
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+```.env
+AWS_ENDPOINT=http://seaweedfs:8333
+AWS_ACCESS_KEY_ID=seaweedfs
+AWS_SECRET_ACCESS_KEY=password
+AWS_REGION=ap-northeast-1
 
-Things you may want to cover:
+DB_HOST=mysql
+DB_PASSWORD=password
+```
 
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+2. 下記を実行
+```zsh
+make setup
+```
